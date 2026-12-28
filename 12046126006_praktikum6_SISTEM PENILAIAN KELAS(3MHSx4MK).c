@@ -1,3 +1,10 @@
+/*
+ * program    : SISTEM PENILAIAN MAHASISWA KELAS(3MHS X 4MK)
+ * nama       : RAFI ZAINI ARRASYID
+ * nim        : 12046126006
+ * kelas      : SISTEM INFORMASI TK 1 26-A
+ */
+
 #include <stdio.h>
 
 int main() {
