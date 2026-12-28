@@ -1,5 +1,11 @@
-#include <stdio.h>
+/*
+ * program    : SISTEM NILAI VARIABEL
+ * nama       : RAFI ZAINI ARRASYID
+ * nim        : 12046126006
+ * kelas      : SISTEM INFORMASI TK 1 26-A
+ */
 
+#include <stdio.h>
 
 void tukar(int *a, int *b);
 
