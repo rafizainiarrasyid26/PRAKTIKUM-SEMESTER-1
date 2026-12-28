@@ -1,9 +1,10 @@
 /*
- *Program   : SISTEM PENILAIAN MAHASISWA
- * Nama     : Rafi zaini arrasyid
- * NIM      : 12046126006
- * Deskripsi:switc-case (char) + nested if untuk denda
+ * program    : SISTEM PENILAIAN MAHASISWA
+ * nama       : RAFI ZAINI ARRASYID
+ * nim        : 12046126006
+ * kelas      : SISTEM INFORMASI TK 1 26-A
  */
+
 
 #include <stdio.h>
 int main() {
